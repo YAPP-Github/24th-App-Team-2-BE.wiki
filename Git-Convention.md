@@ -24,7 +24,7 @@ Branch의 Naming Rule은 1.2.1.을 준수합니다.
 
 ### 1.2.3. Example
 
-feature/XPR-321
+feature/XPR-3-1
 
 ### 1.3. Commit
 
